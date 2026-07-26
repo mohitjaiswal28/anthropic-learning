@@ -36,9 +36,9 @@ The context window represents the active working memory of the model during a se
   </tbody>
 </table>
 
-<span style="color: red;">As the context window fills, API costs increase and the model's processing latency degrades. Proper management is required for sustained sessions.</span>
+<blockquote>As the context window fills, API costs increase and the model's processing latency degrades. Proper management is required for sustained sessions.</blockquote>
 
 ## 4. The Agentic Loop
 The agentic loop is the autonomous execution cycle that powers Claude Code. 
 
-![Angetic Loop](agentic-loop.png)
+![Agentic Loop](agentic-loop.png)

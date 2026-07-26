@@ -2,7 +2,7 @@
 
 The Claude Chrome Extension embeds the model directly into the browser, allowing it to manipulate the Document Object Model (DOM) and execute browser workflows.
 
-## Key Capabilities
+## 1. Key Capabilities
 
 * **DOM Interaction:** Simulates mouse clicks, keystrokes, and form submissions through Chrome automation APIs.
 * **Multi-tab Workflows:** Operates across multiple active browser tabs simultaneously.

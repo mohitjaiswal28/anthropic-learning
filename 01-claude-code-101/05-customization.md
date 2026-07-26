@@ -24,7 +24,7 @@ Claude Code can be customized to enforce project rules and integrate with extern
     <tr>
       <td><strong>Skills</strong></td>
       <td>Encoded verification loops and terminal workflows that combine repetitive manual checks into a single command.</td>
-      <td>A custom <code>/verify</code> skill programmed to compile the build, execute unit tests, and parse the linter output automatically.</td>
+      <td>A custom <code>verify-build</code> skill programmed to compile the build, execute unit tests, and parse the linter output automatically.</td>
     </tr>
     <tr>
       <td><strong>MCP (Model Context Protocol)</strong></td>
